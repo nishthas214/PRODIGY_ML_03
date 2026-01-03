@@ -34,5 +34,5 @@ The dataset used is the [Dogs vs. Cats competition dataset](https://www.kaggle.c
 The model successfully classifies images with a visualization block that displays the image alongside its predicted label (Cat or Dog).
 
 ---
-**Author:** [Your Name]
+**Author:** [Nishtha S]
 **Internship:** Prodigy InfoTech (Machine Learning Intern)
